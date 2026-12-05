@@ -3,7 +3,7 @@
 安装：  
 
 ```bash
-pip install mc_uuid-0.2.0-py3-none-any.whl
+pip install MC-UUID-WMCL
 ```
 
 用法：  
